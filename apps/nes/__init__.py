@@ -93,7 +93,7 @@ def _discover_games():
         if rom in KNOWN_GAMES:
             title, mapper, battery = KNOWN_GAMES[rom]
         else:
-            title = rom[:-4].replace("_", " ").replace("-", " ").title()
+            title = rom[:-4].replace("_", " ").replace("-", " ")
             mapper, battery = "ROM", True
         found.append((rom, title, mapper, battery))
     if not found:

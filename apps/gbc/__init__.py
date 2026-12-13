@@ -129,7 +129,7 @@ def _discover_games():
             title, sys_tag, battery = KNOWN_GAMES[rom]
         else:
             base = _strip_ext(rom)
-            title = base.replace("_", " ").replace("-", " ").title()
+            title = base.replace("_", " ").replace("-", " ")
             sys_tag = "GBC" if low.endswith(".gbc") else "DMG"
             battery = True
         found.append((rom, title, sys_tag, battery))
